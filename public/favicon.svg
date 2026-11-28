@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sonoraGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#FB7185" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#111117" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#sonoraGrad)" stroke-opacity="0.45" stroke-width="2" />
+  <rect x="16" y="26" width="5" height="12" rx="2.5" fill="url(#sonoraGrad)" />
+  <rect x="24" y="18" width="5" height="28" rx="2.5" fill="url(#sonoraGrad)" />
+  <rect x="32" y="13" width="5" height="38" rx="2.5" fill="#F8FAFC" />
+  <rect x="40" y="21" width="5" height="22" rx="2.5" fill="url(#sonoraGrad)" />
+  <rect x="48" y="28" width="4" height="8" rx="2" fill="url(#sonoraGrad)" opacity="0.8" />
+</svg>
